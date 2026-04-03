@@ -1,0 +1,37 @@
+{
+  "name": "slothub",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "init-db": "node scripts/init-db.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Unified Booking & Waitlist System",
+  "dependencies": {
+    "autoprefixer": "^10.4.16",
+    "bcryptjs": "^2.4.3",
+    "date-fns": "^3.0.1",
+    "mysql2": "^3.6.5",
+    "next": "^15.5.3",
+    "next-auth": "^5.0.0-beta.29",
+    "postcss": "^8.4.31",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^24.5.2",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "eslint": "^9.35.0",
+    "eslint-config-next": "^15.5.3",
+    "typescript": "^5.9.2"
+  }
+}
